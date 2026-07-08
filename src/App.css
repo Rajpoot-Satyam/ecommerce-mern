@@ -1,0 +1,228 @@
+/* *{
+  background-color: rgba(0, 0, 0, .2);
+} */
+body {
+  padding-top: 70px; /* Adjust to your header height */
+}
+.popular-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.fit-popular-item {
+  text-align: center;
+  margin-bottom: 25px;
+  
+}
+
+.fit-popular-item h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+.fit-popular-item hr {
+  width: 80px;
+  height: 3px;
+  background-color: #ff4d4f;
+  border: none;
+  margin: 0 auto;
+}
+.popular-section {
+  padding: 20px;
+  background-color: white; /* or any contrasting color */
+  box-sizing: border-box;
+}
+.popular-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 60px; /* space between Women/Men/Kids sections */
+  padding: 40px 0;
+  width: 100%;
+  box-sizing: border-box;           /* optional: add some margin around */
+}
+.popular-box{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  align-items: start;
+  gap: 25px;
+  width: 90%;
+  max-width: 1200px;
+  justify-items: center;
+}
+.popular-box .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 420px; /* fix uniform card height across sections */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.popular-box .item img {
+  width: 100%;
+  height: 300px;              /* consistent height for all sections */
+  object-fit: cover;          /* crops image while keeping aspect ratio */
+  object-position: center;    /* centers the crop */
+  display: block;
+  border-radius: 6px;
+}
+.popular-box .item h3 {
+  margin: 10px 0 5px;
+  font-size: 1rem;
+  color: #333;
+}
+.popular-box .item p {
+  margin: 0 0 10px;
+  color: #777;
+  font-size: 0.9rem;
+}
+.popular-box .item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+@media (max-width: 768px) {
+  .popular-box {
+    gap: 15px;
+  }
+  .fit-popular-item h1 {
+    font-size: 1.4rem;
+  }
+}
+
+  .custom-card {
+  width: 200px;
+  height: auto; /* Let height adjust automatically */
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.custom-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+.shop-category {
+  padding: 20px;
+}
+.shopcategory-banner {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+.shopcategory-indexSort {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.shopcategory-products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+  gap: 20px; /* spacing between items */
+  padding: 10px;
+}
+
+
+
+/* Cartitems css */
+.cartitems{
+    margin: 50px 70px;
+}
+.cartitems hr{
+    height: 3px;
+    background: #e2e2e2;
+    border: 0;
+}
+.cartitems-format-main{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+}
+.cartitems-format{
+    font-size: 15px;
+    font-weight: 500;
+}
+.carticon-product-icon{
+    height: 50px;
+}
+.cartitems-remove-icon{
+    width: 15px;
+    margin: 0px 30px;
+    cursor: pointer;
+}
+.cartitems-quantity{
+height: 40px;
+width: 100px;
+}
+.cartitems-down{
+    display: flex;
+    margin: 70px 0px;
+}
+.cartitems-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 30px;
+}
+.cartitems-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.cartitems-total button{
+    width: 250px;
+    height: 50px;
+    outline: none;
+    border: none;
+    background: #ff5a5a;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cartitems-promocode{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+
+}
+.cartitems-promocode p{
+    color: #555;
+}
+.cartitems-promobox{
+    width: 300px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 50px;
+    background: #eaeaea;
+}
+.cartitems-promobox input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 300px;
+    height: 50px;
+}
+
+.cartitems-promobox button{
+    width: 150px;
+    height: 50px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
